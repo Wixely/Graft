@@ -2,6 +2,14 @@
 
 Recorded: 2026-09-18. Owner: Next agent. Review when dependency/toolchain or publish configuration changes.
 
+## Runtime servicing (2026-12-15)
+
+Self-contained executables and the Blazor browser client pin runtime 10.0.16.
+Microsoft package references use the same servicing version. Rebuild all release
+executables and browser assets when changing these pins; a shared host runtime
+update does not service bundled runtimes. Existing native Linux compatibility
+evidence applies only to the binaries recorded in its validation reports.
+
 ## Developer baseline
 
 For repository capacity, `dotnet run --project tests/Graft.Git.Scale/Graft.Git.Scale.csproj`
@@ -9,7 +17,7 @@ runs protocol checks and a 96 MiB durable receive/restart/fetch workflow. Append
 for the exact 4 GiB boundary (allow several GiB of free temporary disk space). Both use
 installed Git as an independent validator. See [capacity evidence](validation/2026-10-24-repository-capacity.md).
 
-Use .NET SDK 10.0.300 or a compatible later .NET 10 feature band (`global.json`), with PowerShell 5.1 on Windows. The probe's `NuGet.config` uses nuget.org only. NuGet versions are pinned in the project and lock file; avoid unrelated upgrades while reproducing acceptance.
+Use .NET SDK 10.0.405 or a compatible later .NET 10 feature band (`global.json`), with PowerShell 5.1 on Windows. The probe's `NuGet.config` uses nuget.org only. NuGet versions are pinned in the project and lock file; avoid unrelated upgrades while reproducing acceptance.
 
 ```powershell
 dotnet build Graft.slnx

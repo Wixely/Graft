@@ -41,6 +41,7 @@
     <Project Path="experiments/storage/Graft.StorageProbe.csproj" />
   </Folder>
   <Folder Name="/experiments/ui/">
+    <Project Path="experiments/ui-client/Graft.Ui.Client.csproj" />
     <Project Path="experiments/ui-server/Graft.Ui.Server.csproj" />
     <Project Path="experiments/ui-checks/Graft.Ui.Checks.csproj" />
   </Folder>

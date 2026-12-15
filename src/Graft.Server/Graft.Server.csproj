@@ -7,7 +7,7 @@
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <PublishAot Condition="'$(GraftServerAot)' == 'true'">true</PublishAot>
     <PublishIISAssets>false</PublishIISAssets>
-    <RuntimeFrameworkVersion Condition="'$(SelfContained)' == 'true'">10.0.14</RuntimeFrameworkVersion>
+    <RuntimeFrameworkVersion Condition="'$(SelfContained)' == 'true'">10.0.16</RuntimeFrameworkVersion>
     <RestorePackagesWithLockFile Condition="'$(RuntimeIdentifier)' == ''">true</RestorePackagesWithLockFile>
     <NuGetLockFilePath Condition="'$(RuntimeIdentifier)' != ''">$(BaseIntermediateOutputPath)packages.$(RuntimeIdentifier).lock.json</NuGetLockFilePath>
     <ClientPublishDir>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../artifacts/client/'))</ClientPublishDir>
@@ -47,8 +47,8 @@
          Wixely's GitHub Packages feed; see ADR 0044. -->
     <PackageReference Include="CupriNet.Hosting" Version="0.6.2" />
     <PackageReference Include="Markdig" Version="1.4.0" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.16" />
     <!-- The Streamable HTTP transport for the forge's own /mcp endpoint. Published NativeAOT with the rest of
          the server; the publish that proved it is recorded in ADR 0009. -->
     <PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.2.0" />

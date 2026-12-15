@@ -12,7 +12,7 @@
     <PublishAot Condition="'$(GraftRunnerAot)' == 'true'">true</PublishAot>
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <!-- Pinned with the forge's: the SDK's own NativeAOT compiler can carry a NuGet advisory (NU1903), which fails restore. -->
-    <RuntimeFrameworkVersion Condition="'$(SelfContained)' == 'true'">10.0.14</RuntimeFrameworkVersion>
+    <RuntimeFrameworkVersion Condition="'$(SelfContained)' == 'true'">10.0.16</RuntimeFrameworkVersion>
     <RestorePackagesWithLockFile Condition="'$(RuntimeIdentifier)' == ''">true</RestorePackagesWithLockFile>
     <NuGetLockFilePath Condition="'$(RuntimeIdentifier)' != ''">$(BaseIntermediateOutputPath)packages.$(RuntimeIdentifier).lock.json</NuGetLockFilePath>
   </PropertyGroup>
@@ -30,7 +30,7 @@
     <!-- The visiting side of a CupriNet Shrine only: no overlay, no listener. See ADR 0037. -->
     <PackageReference Include="CupriNet.Shrine" Version="0.6.2" />
     <PackageReference Include="CupriNet.Alembic.BouncyCastle" Version="0.6.2" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.16" />
   </ItemGroup>
 </Project>
